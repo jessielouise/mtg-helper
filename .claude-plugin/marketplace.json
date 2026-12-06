@@ -1,0 +1,12 @@
+{
+  "name": "mtg-helper",
+  "owner": { "name": "mtg-helper" },
+  "plugins": [
+    {
+      "name": "mtg-helper",
+      "source": "./plugins/mtg-helper",
+      "description": "Adaptive Magic: The Gathering assistant: Commander decks built to your bracket and budget, deck reviews, drafting, rules and collections, checked against live Scryfall data.",
+      "version": "2.0.0"
+    }
+  ]
+}

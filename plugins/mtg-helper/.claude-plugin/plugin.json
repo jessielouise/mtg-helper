@@ -1,0 +1,7 @@
+{
+  "name": "mtg-helper",
+  "version": "2.0.0",
+  "description": "Adaptive Magic: The Gathering assistant: Commander deckbuilding to your bracket and budget, deck reviews and precon upgrades, draft picks, rules and card interactions, and collection spreadsheets, all checked against live Scryfall data.",
+  "license": "MIT",
+  "keywords": ["mtg", "magic-the-gathering", "commander", "edh", "deckbuilding", "scryfall", "draft"]
+}
