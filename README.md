@@ -34,7 +34,7 @@ which one?"*, *"How does Blood Moon interact with Urza's Saga?"*
 ```
 
 **Claude.ai (as a skill)**: download
-[`mtg-helper-skill.zip`](https://github.com/jessielouise/mtg-helper/raw/main/mtg-helper-skill.zip),
+[`mtg-helper-skill.zip`](https://github.com/jessielouise/mtg-helper/releases/latest/download/mtg-helper-skill.zip),
 then Settings → Capabilities → Skills → Upload skill.
 
 **Any setup**: copy `plugins/mtg-helper/skills/mtg-helper/` into

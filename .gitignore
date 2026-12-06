@@ -1,0 +1,2 @@
+# Release builds go in GitHub Releases, not the repo
+*.zip
