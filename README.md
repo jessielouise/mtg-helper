@@ -1,23 +1,28 @@
 # MTG Helper
 
-A Claude skill for Magic: The Gathering players, centered on Commander (EDH).
+A Claude skill for Magic: The Gathering players, in whatever format you play:
+Commander, Standard, Pioneer, Modern, Legacy, Pauper, MTG Arena (Bo1, Bo3,
+Historic, Brawl), draft and sealed, or kitchen-table casual.
 
-- **Builds decks to your table.** It asks your bracket (1-5), budget and
-  playstyle first, then builds to them instead of a one-size-fits-all list.
+- **Builds decks to you.** It asks your format, how competitive you want to be
+  (or your Commander bracket), your budget in dollars or Arena wildcards, and
+  your playstyle first, then builds to those.
 - **Reviews and upgrades decks.** Paste a list or a precon and get legality
-  checks, a bracket estimate with reasons, and ranked out → in swaps with
-  prices.
+  checks, ranked out → in swaps with prices, sideboard plans for Bo3, and
+  bracket estimates for Commander.
 - **Uses real card data.** Every card is checked against
-  [Scryfall](https://scryfall.com), including the live Game Changers list, so
-  it doesn't invent costs or oracle text.
+  [Scryfall](https://scryfall.com): legality, bans, Arena availability, prices
+  and the Commander Game Changers list. It looks up the current metagame
+  instead of guessing.
 - **Also covers** draft picks and sealed pools, rules and card interactions,
   and collection spreadsheets.
-- **Gives you files.** Decklists in `.txt` format that import into Moxfield,
-  Archidekt, Arena and MTGO; collections and analyses as `.xlsx`.
+- **Gives you files.** Decklists in `.txt` format that import into Arena,
+  MTGO, Moxfield and Archidekt; collections and analyses as `.xlsx`.
 
-Try: *"Build me a Bracket 3 Prosper deck under $150"*, *"What bracket is this
-list?"*, *"Upgrade the Bloomburrow Squirrel precon for $40"*, *"P1P1, which
-one?"*, *"How does Blood Moon interact with Urza's Saga?"*
+Try: *"Build me a budget Pioneer deck"*, *"Mono-red for Arena Bo1, under 8
+rare wildcards"*, *"How should I sideboard against control?"*, *"Build a
+Bracket 3 Prosper deck under $150"*, *"What bracket is this list?"*, *"P1P1,
+which one?"*, *"How does Blood Moon interact with Urza's Saga?"*
 
 ## Install
 
@@ -48,13 +53,16 @@ marks card details as unverified.
 skills/mtg-helper/
   SKILL.md                  how Claude should approach Magic requests
   scripts/deck_check.py     checks a decklist against Scryfall (Python 3, no installs)
-  references/               brackets, deckbuilding, drafting, rules, collections, Scryfall syntax
+  references/               constructed formats, Commander deckbuilding and brackets,
+                            drafting, rules, collections, Scryfall syntax
 ```
 
 `deck_check.py` also works on its own:
 
 ```
-python deck_check.py my_deck.txt
+python deck_check.py my_deck.txt --format pioneer
+python deck_check.py my_deck.txt --format historic --arena
+python deck_check.py my_deck.txt --format commander
 ```
 
 ## Notes

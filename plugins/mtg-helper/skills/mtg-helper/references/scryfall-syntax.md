@@ -51,5 +51,11 @@ Add `&dir=asc|desc`.
 - Budget removal for a Golgari deck, Bracket 2 safe:
   `id<=bg otag:removal -is:gamechanger usd<1 f:commander&order=edhrec`
 - Every Game Changer a Simic deck could run: `id<=ug is:gamechanger`
+- Pioneer-legal red 1-drop creatures: `f:pioneer c:r t:creature mv=1`
+- Arena-available Standard counterspells, cheapest wildcards first:
+  `f:standard game:arena o:"counter target" r<=uncommon`
+- Pauper removal: `f:pauper otag:removal&order=edhrec`
+- Cards rotating or newly legal: check `GET /sets` for release dates and
+  `f:standard` for the current pool rather than relying on memory.
 
 URL-encode spaces as `+` or `%20` and quotes as `%22` when fetching.

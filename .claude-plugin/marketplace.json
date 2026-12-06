@@ -5,8 +5,8 @@
     {
       "name": "mtg-helper",
       "source": "./plugins/mtg-helper",
-      "description": "Adaptive Magic: The Gathering assistant: Commander decks built to your bracket and budget, deck reviews, drafting, rules and collections, checked against live Scryfall data.",
-      "version": "2.0.0"
+      "description": "Adaptive Magic: The Gathering assistant for every format: Commander, Standard, Pioneer, Modern, Pauper, Arena, limited and casual. Builds and reviews decks to your power level and budget, checked against live Scryfall data.",
+      "version": "2.1.0"
     }
   ]
 }

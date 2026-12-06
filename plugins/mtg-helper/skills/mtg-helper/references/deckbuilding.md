@@ -1,4 +1,7 @@
-# Deckbuilding, Reviews and Upgrades
+# Commander Deckbuilding, Reviews and Upgrades
+
+For 60-card formats (Standard, Pioneer, Modern, Pauper, Arena, casual), read
+`references/constructed.md` instead.
 
 **Confirm the bracket and budget first** (SKILL.md section 0,
 `references/brackets.md`). Bracket changes *which* cards belong; budget changes
@@ -94,9 +97,9 @@ If they share a collection, build from it first: filter to the commander's
 color identity, use what they own, and list purchases separately with prices
 so they see exactly what to buy.
 
-## 60-card and other formats
+## Brawl
 
-Casual constructed: at least 60 cards, up to 4 copies, typically ~24 lands
-(20-22 for low-curve aggro), ~24 creatures or threats and ~12 spells. Run the
-script with `--format standard`, `pioneer`, `modern`, `pauper`, etc. to check
-legality.
+Arena's Brawl uses the same approach with a smaller pool: check
+`legalities.brawl` (100 cards) or `legalities.standardbrawl` (60 cards), keep
+to `game:arena`, and budget in wildcards. Run the script with
+`--format brawl` or `--format standardbrawl`.
